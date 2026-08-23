@@ -37,4 +37,4 @@
 #       - This is optional if the email is unavailable. However, Copyright
 #         requires at least 1 contactable channel so ensure the alternatives are
 #         available.
-Copyright 2026 (Holloway) Chew, Kean Ho <hello@chewkeanho.com>
+Copyright 2026 MyTeksi Sdn. Bhd. (201101025619) OR GrabCar Sdn. Bhd. (201401013360) (https://merchant.grab.com/en-my/brand-centre/grabpay-online)

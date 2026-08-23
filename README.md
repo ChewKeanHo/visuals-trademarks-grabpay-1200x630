@@ -1,4 +1,4 @@
-# GrabPay's Trademark Logo 1200x630 | (Holloway) Chew, Kean Ho's Creative Visuals
+# GrabPay's Trademark 1200x630 Logo | (Holloway) Chew, Kean Ho's Creative Visuals
 
 [![logo](/share/icons/chewkeanho/trademarks/grabpay_1200x630.svg)](#)
 
@@ -165,8 +165,8 @@ Unless otherwise specified in writing, you **MUST** attribute back to the
 creator(s) as follows:
 
 ```
-Title: GrabPay's Trademark Logo 1200x630
-Creators: Grab
+Title: GrabPay's Trademark 1200x630 Logo
+Creators: MyTeksi Sdn. Bhd. (201101025619) OR GrabCar Sdn. Bhd. (201401013360)
 Packaged-By: (Holloway) Chew, Kean Ho
 Contact: hello@chewkeanho.com
 SKU: chewkeanho-visuals-trademarks-grabpay-1200x630
